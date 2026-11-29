@@ -115,7 +115,7 @@
 ## 📅 Frase do dia
 
 <!-- QUOTE-START -->
-> "O povo não deve temer o governo. O governo deve temer o povo."
+> "O verdadeiro poder não está em dominar os elementos, mas em harmonizá-los."
 <!-- QUOTE-END -->
 
 <details>
