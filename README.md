@@ -115,7 +115,7 @@
 ## 📅 Frase do dia
 
 <!-- QUOTE-START -->
-> "Adamaï não voa sozinho: até os dragões precisam de aliados de confiança."
+> "Paz é só uma ilusão... mas vale a pena lutar por ela."
 <!-- QUOTE-END -->
 
 <details>
