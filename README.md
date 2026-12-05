@@ -115,7 +115,7 @@
 ## 📅 Frase do dia
 
 <!-- QUOTE-START -->
-> "Eu tenho um sonho: um dia cada pessoa controlará seu próprio destino."
+> "Wakfu é a energia da vida: alimente seus projetos com paixão, não apenas com lógica."
 <!-- QUOTE-END -->
 
 <details>
