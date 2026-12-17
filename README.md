@@ -115,7 +115,7 @@
 ## 📅 Frase do dia
 
 <!-- QUOTE-START -->
-> "Se você não arriscar, não criará um futuro!"
+> "Missão cumprida não é um commit  é saber que seu trabalho protegeu algo maior."
 <!-- QUOTE-END -->
 
 <details>
