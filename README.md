@@ -115,7 +115,7 @@
 ## 📅 Frase do dia
 
 <!-- QUOTE-START -->
-> "No mundo digital, todos são invisíveis  até que seu código fale por você."
+> "Wakfu é a energia da vida: alimente seus projetos com paixão, não apenas com lógica."
 <!-- QUOTE-END -->
 
 <details>
