@@ -115,7 +115,7 @@
 ## 📅 Frase do dia
 
 <!-- QUOTE-START -->
-> "Se pudesse redimir um erro terrível com sua própria vida... você não faria?"
+> "O verdadeiro poder está em proteger os outros, mesmo que ninguém jamais saiba seu nome."
 <!-- QUOTE-END -->
 
 <details>
