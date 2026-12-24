@@ -115,7 +115,7 @@
 ## 📅 Frase do dia
 
 <!-- QUOTE-START -->
-> "O verdadeiro poder está em proteger os outros, mesmo que ninguém jamais saiba seu nome."
+> "O tempo de Xelor não para  use cada segundo com intenção."
 <!-- QUOTE-END -->
 
 <details>
